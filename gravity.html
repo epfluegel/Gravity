@@ -63,6 +63,7 @@ button.map-cell{padding:0;border-radius:0;min-width:0;cursor:pointer}button.map-
 .touch-controls [data-direction="right"]{grid-area:2/3}.touch-controls [data-direction="down"]{grid-area:3/2}
 .touch-controls #brakeButton{grid-area:4/1/5/4;width:100%}
 @media(pointer:coarse),(max-width:650px){.touch-controls{display:grid}}
+@media(pointer:coarse),(max-width:650px){#fullButton{display:none}}
 </style></head>
 <body><main class="cabinet">
  <header><div class="tools"><button id="helpButton">Escape: Help</button><button id="soundButton" class="icon-button" title="Enable sound" aria-label="Enable sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="sound-waves" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="sound-mute" d="m16 9 6 6m0-6-6 6"/></svg></button><button id="fullButton" class="icon-button" title="Toggle full screen" aria-label="Toggle full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button></div></header>
