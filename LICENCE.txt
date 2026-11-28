@@ -1,0 +1,26 @@
+Gravity Noncommercial Attribution Licence 1.0
+
+Original Game by Eckhard Pfluegel (1988)
+Copyright (c) Eckhard Pfluegel. All rights not expressly granted are reserved.
+
+1. Scope
+These terms apply to Gravity's original game, original disk images, browser adaptation, code, graphics, level data, music, sound effects and accompanying documentation, to the extent that Eckhard Pfluegel holds the relevant rights. Third-party materials are excluded and remain subject to their own terms.
+
+2. Permission
+You may play, download, copy, share, redistribute and adapt the covered material for noncommercial purposes without requesting permission. This includes modifications made with AI assistance. These permissions are subject to the conditions below.
+
+3. Attribution and adaptations
+Retain this licence and existing copyright and attribution notices in copies and adaptations. Include the credit "Original Game by Eckhard Pfluegel (1988)" in accompanying documentation and, for publicly playable versions, in a reasonably visible credits, about or equivalent area. Clearly identify modified versions and describe the changes. You may credit your own contributions, but must not claim authorship of the original game or imply Eckhard Pfluegel's endorsement.
+
+4. No commercial use or monetisation
+You may not use the covered material for commercial purposes or monetise it. This includes selling copies or adaptations, charging for access, subscriptions or in-game features, and distributing or operating the game through advertising-supported or sponsored offerings that generate revenue from it. Use primarily intended for commercial advantage or monetary compensation is prohibited, including monetisation of modified versions. No commercial rights are granted by this licence.
+
+5. Redistribution
+Supply these terms with redistributed copies and adaptations, preserving the attribution and noncommercial restrictions on the covered material. You may not grant others commercial rights to that material.
+
+6. Third-party font
+The CPC464 pixel font v1.100 by Damian Vila is separately dedicated under CC0 1.0 Universal. The noncommercial and attribution conditions above do not apply to that font or other independently licensed third-party material. Font source: https://github.com/damianvila/font-cpc464
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+7. Statutory rights and disclaimer
+Nothing in these terms restricts uses permitted by applicable law independently of this licence. The covered material is provided "as is", without warranties of any kind, to the extent permitted by law. To the same extent, the rights holder is not liable for damages arising from its use.
