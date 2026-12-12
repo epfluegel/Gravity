@@ -14,7 +14,7 @@ Use Enter to start, the arrow keys to adjust momentum, and Space to brake. Hold 
 
 [Open Gravity Mobile](https://epfluegel.github.io/Gravity/mobile/index.html) for tilt steering, shake to brake and softer wall collisions. Radiators remain dangerous. Classic retains the original collisions and offers touch keys on phones.
 
-On iPhone, open Mobile in Safari and choose Share, then Add to Home Screen. On Android, choose Install app or Add to Home screen in the browser menu. Launch once online and wait for offline readiness. Tap Tilt, allow motion access, then tap the title screen and turn the phone sideways. Touch buttons work without sensor access.
+On iPhone, open Mobile in Safari and choose Share, then Add to Home Screen. On Android, choose Install app or Add to Home screen in the browser menu. Launch once online and wait for offline readiness. Tap the title screen, allow motion access and hold the phone steady in landscape to calibrate. Hold the screen for Space or touch with two fingers to return to the title. For touch buttons without motion access, choose Classic.
 
 ## Original disk images
 
