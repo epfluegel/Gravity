@@ -6,9 +6,15 @@ Gravity is an Amstrad CPC game originally published in Schneider Magazin. This b
 
 ## Play
 
-Open [the landing page](index.html), then select **Play Gravity**. The game opens in a separate window. You can also open [the game](gravity.html) directly. Both HTML files are self-contained and work offline; no installation or build is needed.
+Open [the landing page](index.html), then select **Play Gravity Classic**. The game opens in a separate window. You can also open [the game](gravity.html) directly. Both HTML files are self-contained and work offline; no installation or build is needed.
 
 Use Enter to start, the arrow keys to adjust momentum, and Space to brake. Hold Space while using the arrows to move through gravity fields at the cost of a faster countdown. Escape ends a game; on the title screen it opens Help.
+
+## Gravity Mobile (2026)
+
+[Open Gravity Mobile](https://epfluegel.github.io/Gravity/mobile/index.html) for tilt steering, shake to brake and softer wall collisions. Radiators remain dangerous. Classic retains the original collisions and offers touch keys on phones.
+
+On iPhone, open Mobile in Safari and choose Share, then Add to Home Screen. On Android, choose Install app or Add to Home screen in the browser menu. Launch once online and wait for offline readiness. Tap Tilt, allow motion access, then tap the title screen and turn the phone sideways. Touch buttons work without sensor access.
 
 ## Original disk images
 
@@ -18,13 +24,14 @@ The [CPCrulez archive entry](https://cpcrulez.fr/GamesTest/gravity.htm) archives
 
 ## GitHub Pages
 
-Place these five files at the root of the publishing repository:
+Place these files and the mobile folder at the root of the publishing repository:
 
 - README.md
 - index.html
 - gravity.html
 - Gravity-original.zip
 - LICENCE.txt
+- mobile/ (index.html, manifest.webmanifest, sw.js and PNG icons)
 
 The website entry point is `index.html`. The JavaScript, styles and images are embedded in the HTML. Development files, analysis, tools and screenshots are not needed for hosting.
 
