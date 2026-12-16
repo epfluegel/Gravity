@@ -1,4 +1,4 @@
-const cacheName='gravity-mobile-3ee16b1bddbed931';
+const cacheName='gravity-mobile-c02f175e44740829';
 const files=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(cacheName);
