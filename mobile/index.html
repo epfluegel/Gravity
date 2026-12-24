@@ -83,11 +83,11 @@ body:has(.tilt-play){background:#000;overflow:hidden}
 .cabinet:not(.tilt-play) header{position:absolute;top:env(safe-area-inset-top,0px);right:0;z-index:3}
 #game{cursor:pointer}
 .rotate-prompt .cal-line{display:block;margin:auto;width:calc(var(--letters)*min(16px,2.15vw));max-width:100%}
-.rotate-prompt .cal-line+.cal-line{margin-top:9px}
+.rotate-prompt .cal-line+.cal-line{margin-top:6px}
 .rotate-prompt .cal-line svg{display:block;width:100%;height:auto}
 #rotationHeading .cal-line{width:calc(var(--letters)*min(20px,4.6vw))}
 .rotate-prompt button{max-width:100%;min-height:42px}
-.tilt-play .rotate-prompt{gap:16px;padding:10px;line-height:1.3;overflow:auto}
+.tilt-play .rotate-prompt{gap:12px;padding:10px;line-height:1.3;overflow:auto}
 #confirmSurface{background:#a4e0cb;color:#10251d;border:0;padding:12px 18px;font-weight:bold}
 @media(max-height:350px){.tilt-play .rotate-prompt{gap:8px}.tilt-play .rotate-prompt p{margin:0;font-size:14px}}
 .cabinet:not(.tilt-play) .display{width:min(100%,calc(1.6 * (100dvh - 24px)));max-height:none;margin:8px auto;flex:none}
@@ -108,7 +108,7 @@ body:has(.tilt-play){background:#000;overflow:hidden}
   <div id="helpPanel" class="help-overlay" role="dialog" aria-modal="true" aria-label="Gravity help" hidden><div class="help-content"><p data-pixel-text>Enter: Start game</p><p data-pixel-text>Arrow keys: Adjust momentum</p><p data-pixel-text>Space: Brake</p><p><span data-pixel-text>Hold Space + arrow keys:</span><br><span data-pixel-text>Move through gravity fields</span></p><p data-pixel-text>Time runs twice as fast while held</p><p data-pixel-text>Escape during play: End game</p><p class="help-credit" data-pixel-text>Original Game by Eckhard Pfluegel (1988)</p><button id="closeHelp" data-pixel-text>Escape: Back to title</button></div></div>
   <div id="mapPanel" class="map-panel" hidden><h2 data-pixel-text>Gravity Cave Map</h2><p id="mapCaption"><span data-pixel-text>Arrow keys: Select. Enter: Teleport.</span><br><span data-pixel-text>Click a cave to teleport immediately.</span></p><div id="mapGrid" class="map-grid"></div><button id="closeMap" data-pixel-text>Press Enter to return to game.</button></div>
  </section>
- <div id="rotatePrompt" class="rotate-prompt" hidden><p id="rotationHeading">Rotate your phone to landscape</p><p id="surfaceHint" hidden>Place your phone flat on a firm surface.</p><button type="button" id="confirmSurface" hidden>Phone is flat &mdash; tap to calibrate</button><p>Best played in landscape. Shake to brake.<br>Hold the game screen for Space.<br>Touch with two fingers to end the game.</p><p>Each bonus adds 25 time units.<br>Running out of time costs one life.</p><button id="exitTiltView">End game</button></div><p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+ <div id="rotatePrompt" class="rotate-prompt" hidden><p id="rotationHeading">Rotate your phone to landscape</p><p id="surfaceHint" hidden>Place your phone flat on a firm surface.</p><button type="button" id="confirmSurface" hidden>Phone is flat &mdash; tap to calibrate</button><p>Best played in landscape. Shake to brake.<br>Hold the game screen for Space.<br>Touch with two fingers to end the game.</p><p>5 lives, 50 time units per life.<br>Each bonus adds 25 time units.<br>Running out of time costs one life.</p><button id="exitTiltView">End game</button></div><p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
  <nav id="touchControls" hidden class="touch-controls" aria-label="Touch game controls"><button id="escapeButton">Escape</button><button data-direction="up" aria-label="Accelerate up">▲</button><button data-direction="left" aria-label="Accelerate left">◀</button><button id="enterButton">Enter</button><button data-direction="right" aria-label="Accelerate right">▶</button><button data-direction="down" aria-label="Accelerate down">▼</button><button id="brakeButton">Space</button><div id="tiltActions" hidden class="tilt-actions"><button id="tiltButton" aria-pressed="false">Tilt</button><button id="calibrateTilt" hidden>Recalibrate</button></div><p id="tiltStatus" hidden role="status">Hold comfortably, then tap Tilt.</p></nav>
  <noscript>This game needs JavaScript enabled.</noscript>
 <section class="install"><div class="guide"><strong>Install Gravity Mobile</strong>
