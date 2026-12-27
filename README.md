@@ -12,9 +12,9 @@ Use Enter to start, the arrow keys to adjust momentum, and Space to brake. Hold 
 
 ## Gravity Mobile (2026)
 
-[Open Gravity Mobile](https://epfluegel.github.io/Gravity/mobile/index.html) for tilt steering, shake to brake and softer wall collisions. Radiators remain dangerous. Classic retains the original collisions and offers touch keys on phones.
+[Open Gravity Mobile](https://epfluegel.github.io/Gravity/mobile/index.html) for tilt steering, shake to brake and softer wall collisions. Obstacles are nonlethal. Each of your five lives starts with 50 time units and each bonus adds 25. Classic retains the original collisions and offers touch keys on phones.
 
-On iPhone, open Mobile in Safari and choose Share, then Add to Home Screen. On Android, choose Install app or Add to Home screen in the browser menu. Launch once online and wait for offline readiness. Tap the title screen, allow motion access and hold the phone steady in landscape to calibrate. Hold the screen for Space or touch with two fingers to return to the title. For touch buttons without motion access, choose Classic.
+On iPhone, open Mobile in Safari and choose Share, then Add to Home Screen. On Android, choose Install app or Add to Home screen in the browser menu. Launch once online and wait for offline readiness. Enable Portrait Orientation Lock in Control Centre. Turn your iPhone sideways with the charging port on the right. Tap the title screen, allow motion access, then lay the phone flat on a firm surface and tap to calibrate. Hold the screen for Space or touch with two fingers to return to the title. For touch buttons without motion access, choose Classic.
 
 ## Original disk images
 
