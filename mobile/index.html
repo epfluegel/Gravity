@@ -97,12 +97,12 @@ body:has(.tilt-play){background:#000;overflow:hidden}
  @media(max-width:350px){#cabinet .cal-line+.cal-line{margin-top:4px}}
  
 /* Seal the two scaled canvas edges against rounding on rotated screens. */
-#cabinet.tilt-play .display{overflow:hidden;box-shadow:none;background:#000}
-#cabinet.tilt-play .display::after{
+#cabinet .display{overflow:hidden;box-shadow:none;background:#000}
+#cabinet .display::after{
  content:"";position:absolute;inset:0;pointer-events:none;
  border-inline:1px solid #000;z-index:1
 }
-#cabinet.tilt-play #game{outline:none;clip-path:inset(0 1px)}
+#cabinet #game{outline:none;clip-path:inset(0 1px)}
 </style></head>
 <body><main id="cabinet" class="cabinet">
 <style>
